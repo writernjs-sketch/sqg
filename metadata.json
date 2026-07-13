@@ -1,0 +1,6 @@
+{
+  "name": "스퀴지 - 토탈 청소 관리",
+  "description": "고급스럽고 전문적인 디자인을 가진 토탈 청소 관리 업체 (주)스퀴지의 웹사이트 및 관리자 대시보드 CMS 시스템입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

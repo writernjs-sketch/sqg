@@ -1,0 +1,54 @@
+{
+  "projectId": "practical-sunup-x2t1j",
+  "collections": {
+    "settings": {
+      "document": {
+        "companyName": { "type": "string" },
+        "ceoName": { "type": "string" },
+        "businessRegNo": { "type": "string" },
+        "contactPhone": { "type": "string" },
+        "address": { "type": "string" },
+        "email": { "type": "string" },
+        "bannerTitle": { "type": "string" },
+        "bannerSubtitle": { "type": "string" },
+        "brandName": { "type": "string" },
+        "logoImage": { "type": "string" },
+        "copyright": { "type": "string" },
+        "socialInstagram": { "type": "string" },
+        "socialBlog": { "type": "string" }
+      }
+    },
+    "services": {
+      "document": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "desc": { "type": "string" },
+        "price": { "type": "string" },
+        "icon": { "type": "string" },
+        "image": { "type": "string" }
+      }
+    },
+    "posts": {
+      "document": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "content": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "views": { "type": "number" },
+        "author": { "type": "string" }
+      }
+    },
+    "inquiries": {
+      "document": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "phone": { "type": "string" },
+        "serviceType": { "type": "string" },
+        "message": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    }
+  }
+}

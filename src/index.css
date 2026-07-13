@@ -1,0 +1,59 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Serif+KR:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-serif: 'Playfair Display', 'Noto Serif KR', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-gmarket: 'Pretendard', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: #ffffff;
+    color: #1f2937;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom Gmarket-like clean headings utility */
+.gmarket-heading {
+  font-family: 'Pretendard', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+/* CSS variable dynamic primary color utility helper classes */
+.theme-bg-primary {
+  background-color: var(--primary-color, #f97316);
+}
+.theme-text-primary {
+  color: var(--primary-color, #f97316);
+}
+.theme-border-primary {
+  borderColor: var(--primary-color, #f97316);
+}
+.theme-focus-ring:focus {
+  --tw-ring-color: var(--primary-color, #f97316);
+}
